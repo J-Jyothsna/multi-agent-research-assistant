@@ -6,3 +6,5 @@
 # Virtual environment
 venv/
 .venv/
+
+chroma_db/
